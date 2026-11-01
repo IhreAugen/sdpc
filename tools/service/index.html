@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>sdpc 远程求解</title><style>body{font:16px system-ui;max-width:850px;margin:40px auto;padding:0 20px}label{display:block;margin:16px 0}input,select,button{font:inherit;padding:8px}pre{background:#f3f5f8;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere}button{cursor:pointer}small{color:#555}</style>
+<h1>sdpc 远程求解</h1><p>任务在服务器上依次计算。完成状态与独立验收结果分别显示。</p>
+<label>访问令牌 <input id="token" type="password" autocomplete="off"></label>
+<label>输入文件 <input id="file" type="file"></label>
+<label>格式 <select id="kind"><option value="conic">Conic JSON</option><option value="lxz">LXZSDP 1</option></select></label>
+<label>精度（位） <select id="bits"><option>53</option><option>128</option><option>256</option><option>512</option><option>768</option><option>1024</option></select></label>
+<label>LXZ 验收容差 <input id="tolerance" value="1e-7"> <small>JSON 模型沿用文件中的设置</small></label>
+<button id="submit">提交</button> <button id="download" disabled>下载结果、日志与核验记录</button>
+<pre id="status">尚未提交任务。令牌不写入浏览器存储。</pre>
+<script>
+let job=null, timer=null;const el=id=>document.getElementById(id);
+async function request(path,body){const r=await fetch(path,{method:body?'POST':'GET',headers:{Authorization:'Bearer '+el('token').value,'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});if(!r.ok)throw Error(await r.text());return r;}
+async function poll(){try{const d=await(await request('/v1/jobs/'+job)).json();el('status').textContent=JSON.stringify(d,null,2);if(!['queued','running'].includes(d.state)){clearInterval(timer);el('download').disabled=false;el('submit').disabled=false;}}catch(e){clearInterval(timer);el('status').textContent=e.message;el('submit').disabled=false;}}
+el('bits').onchange=()=>{el('tolerance').value=el('bits').value==='53'?'1e-7':'1e-100';};
+el('submit').onclick=async()=>{try{if(!el('file').files.length)throw Error('请先选择输入文件');el('submit').disabled=true;el('download').disabled=true;const body={kind:el('kind').value,bits:Number(el('bits').value),threads:1,input_text:await el('file').files[0].text()};if(body.kind==='lxz')body.tolerance=el('tolerance').value;const d=await(await request('/v1/jobs',body)).json();job=d.id;clearInterval(timer);timer=setInterval(poll,2000);await poll();}catch(e){el('status').textContent=e.message;el('submit').disabled=false;}};
+el('download').onclick=async()=>{try{const blob=await(await request('/v1/jobs/'+job+'/archive')).blob();const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=job+'.zip';a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);}catch(e){el('status').textContent=e.message;}};
+</script></html>
