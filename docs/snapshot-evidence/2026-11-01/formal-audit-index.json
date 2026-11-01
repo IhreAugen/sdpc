@@ -1,0 +1,50 @@
+[
+  {
+    "run": "formal-17759-A",
+    "native_status": "NumericalError",
+    "accepted": false,
+    "point_sha256": "30c4c1185c43fb344a9353cc55f4b7b29c397cdb2740245c7c4266d394b804cf",
+    "point_audit": "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/runs/formal-17759-A/diagnostic-audit.json",
+    "deduplicated_by_exact_point_hash": true
+  },
+  {
+    "run": "formal-17759-B",
+    "native_status": "NumericalError",
+    "accepted": false,
+    "point_sha256": "30c4c1185c43fb344a9353cc55f4b7b29c397cdb2740245c7c4266d394b804cf",
+    "point_audit": "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/runs/formal-17759-A/diagnostic-audit.json",
+    "deduplicated_by_exact_point_hash": true
+  },
+  {
+    "run": "formal-test2-A",
+    "native_status": "NumericalError",
+    "accepted": false,
+    "point_sha256": "5520a23f6f85999b4890474befc52449e7c47b3fa2e343190ca407a63510d892",
+    "point_audit": "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/runs/formal-test2-A/diagnostic-audit.json",
+    "deduplicated_by_exact_point_hash": true
+  },
+  {
+    "run": "formal-test2-B",
+    "native_status": "NumericalError",
+    "accepted": false,
+    "point_sha256": "5520a23f6f85999b4890474befc52449e7c47b3fa2e343190ca407a63510d892",
+    "point_audit": "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/runs/formal-test2-A/diagnostic-audit.json",
+    "deduplicated_by_exact_point_hash": true
+  },
+  {
+    "run": "formal-psd-replay-A",
+    "native_status": "NumericalError",
+    "accepted": false,
+    "point_sha256": "91cf25b4abb8377e37629a1028b55505a8800308cb8f80abd8a1c2bfcd70bd69",
+    "point_audit": "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/runs/formal-psd-replay-A/diagnostic-audit.json",
+    "deduplicated_by_exact_point_hash": true
+  },
+  {
+    "run": "formal-psd-replay-B",
+    "native_status": "InsufficientProgress",
+    "accepted": false,
+    "point_sha256": "91cf25b4abb8377e37629a1028b55505a8800308cb8f80abd8a1c2bfcd70bd69",
+    "point_audit": "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/runs/formal-psd-replay-A/diagnostic-audit.json",
+    "deduplicated_by_exact_point_hash": true
+  }
+]

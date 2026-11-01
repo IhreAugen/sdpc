@@ -1,0 +1,52 @@
+{
+  "numpy_version": "2.4.6",
+  "numpy_build_dependencies": {
+    "blas": {
+      "name": "accelerate",
+      "found": true,
+      "version": "unknown",
+      "detection method": "system",
+      "include directory": "unknown",
+      "lib directory": "unknown",
+      "openblas configuration": "unknown",
+      "pc file directory": "unknown"
+    },
+    "lapack": {
+      "name": "accelerate",
+      "found": true,
+      "version": "unknown",
+      "detection method": "system",
+      "include directory": "unknown",
+      "lib directory": "unknown",
+      "openblas configuration": "unknown",
+      "pc file directory": "unknown"
+    }
+  },
+  "sdpx_backend": "sdp-accelerate",
+  "independent_numerical_kernel": "mpmath eigsy/matrix/scalar loops at 80 decimal digits",
+  "exact_finite_check": "Fraction determinant of binary64 operands in psd-conversion-exact-counterexample.json",
+  "corrections": [
+    {
+      "files": [
+        "directions/floor-test2-augmented/psd-conversion-audit.json",
+        "directions/floor-test2-augmented/psd-conversion-audit-block19.json",
+        "directions/floor-test2-augmented/psd-conversion-audit-block22.json"
+      ],
+      "field": "evidence",
+      "correction": "The NumPy Cholesky call shares Accelerate, so is not independent at factorization-kernel level. mpmath spectra remain independent."
+    },
+    {
+      "file": "directions/floor-test2-augmented/psd-conversion-audit.json",
+      "field": "rounded_native_matrix_max",
+      "correction": "Initial script used eig[-1], which does not select the final mpmath matrix entry. Use the two block-specific reruns with eig[n-1]. Minimum eigenvalues unaffected."
+    },
+    {
+      "file": "directions/control-test2-condensed/H-arithmetic-audit.json",
+      "correction": "Initial script used 1/math.sqrt(2), one ulp different from Rust FloatConst. Use H-arithmetic-audit-corrected-constant.json instead."
+    },
+    {
+      "file": "post_checks.py",
+      "correction": "The formal-psd-replay run label lacked test2; model-dimension validation rejected the incorrectly routed audit. The selector now uses the recorded input filename, and completed audits are resumed only after checking the native solution SHA. Initial routing error logs are retained."
+    }
+  ]
+}

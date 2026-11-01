@@ -1,0 +1,29 @@
+{
+  "description": "Historical provenance for retained Rust ports. The Julia modeling frontend is retired; the original source is preserved in the dated retirement archive outside this checkout. Hashes identify the reused source, not a live destination.",
+  "license": "SDPX.jl-LICENSE",
+  "files": [
+    {
+      "source": "SDPX.jl/src/core/kktsystem.jl",
+      "destination": "crates/solver/src/solver/default/kktsystem.rs",
+      "original_sha256": "369240300fba57a6080ad61e35296179c7d91025f80e5a8986209bae09a5c1cd"
+    },
+    {
+      "source": "SDPX.jl/src/settings.jl",
+      "destination": "crates/solver/src/solver/default/settings.rs",
+      "original_sha256": "fbf5f0332a4ea7b0330166af08bcd61f03766b1b82142ef050d3f96d6e023932"
+    },
+    {
+      "source": "GenericLinearAlgebra.jl v0.4.0/src/svd.jl",
+      "reference": "https://github.com/JuliaLinearAlgebra/GenericLinearAlgebra.jl",
+      "destination": "crates/solver/src/algebra/dense/blas/mpfr.rs",
+      "original_sha256": "da91f271c5f88ac14952056680de5526180977f7d80d0e20948c09b28a7d9b90",
+      "license": "MIT, copyright Andreas Noack; notice retained beside ported code"
+    },
+    {
+      "source": "LAPACK v3.12.1/SRC/{dlasq1,dlasq2,dlasq3,dlasq4,dlasq5,dlasq6,dlas2}.f",
+      "reference": "https://github.com/Reference-LAPACK/lapack/tree/v3.12.1/SRC",
+      "destination": "crates/solver/src/algebra/dense/blas/mpfr_dqds.rs",
+      "license": "LAPACK-LICENSE"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "order": "AB",
+  "runs": [
+    {
+      "command": [
+        "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/sdpx-probe6",
+        "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/test2-53.json",
+        "--precision",
+        "53",
+        "--threads",
+        "4",
+        "--output",
+        "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/runs/formal-psd-replay-A/solution.json"
+      ],
+      "diagnostic_environment": {
+        "SDPX_TEST_SHIFT_FLOOR": "1"
+      },
+      "binary_sha256": "b2af45513a8eb106f15b0aeafef8510b043511460625fb57098a2b11012c5026",
+      "input_sha256": "9b7953e570e5a51bc29c95e6871eaced8ecc9b0d737b8caedd76b777fb0c329c",
+      "exit_code": 2,
+      "watchdog": false,
+      "bits": 53,
+      "process_seconds": 244.36922849999974,
+      "peak_rss_bytes": 7781629952,
+      "status": "NumericalError",
+      "iterations": 26,
+      "native_seconds": 244.229126458,
+      "api_seconds": 244.2299095,
+      "linear_solver": "faer",
+      "kkt_form": "augmented",
+      "arm": "A"
+    },
+    {
+      "command": [
+        "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/sdpx-probe6",
+        "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/test2-53.json",
+        "--precision",
+        "53",
+        "--threads",
+        "4",
+        "--output",
+        "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/runs/formal-psd-replay-B/solution.json"
+      ],
+      "diagnostic_environment": {
+        "SDPX_TEST_SHIFT_FLOOR": "1",
+        "SDPX_TEST_ACTUAL_PSD_STEP": "1"
+      },
+      "binary_sha256": "b2af45513a8eb106f15b0aeafef8510b043511460625fb57098a2b11012c5026",
+      "input_sha256": "9b7953e570e5a51bc29c95e6871eaced8ecc9b0d737b8caedd76b777fb0c329c",
+      "exit_code": 2,
+      "watchdog": false,
+      "bits": 53,
+      "process_seconds": 270.5742396659916,
+      "peak_rss_bytes": 7782940672,
+      "status": "InsufficientProgress",
+      "iterations": 29,
+      "native_seconds": 270.365700624,
+      "api_seconds": 270.366550708,
+      "linear_solver": "faer",
+      "kkt_form": "augmented",
+      "arm": "B"
+    }
+  ],
+  "warning": "Identical experimental retry floor in both arms; this floor is not enabled in production. Failure time is not accepted-solve speed."
+}

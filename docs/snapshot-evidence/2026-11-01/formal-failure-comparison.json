@@ -1,0 +1,130 @@
+[
+  {
+    "case": "17759",
+    "order": "AB",
+    "runs": [
+      {
+        "command": [
+          "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/sdpx-baseline",
+          "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/17759-53.json",
+          "--precision",
+          "53",
+          "--threads",
+          "4",
+          "--output",
+          "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/runs/formal-17759-A/solution.json"
+        ],
+        "diagnostic_environment": {},
+        "binary_sha256": "2217c084c00ddc651c36ba01629787316ad90f6e4225b0e46400267a512e0596",
+        "input_sha256": "adc13fdf35a43f9266039868c08cb01f4ff74055c7ba91adeb8afaf7b7b5895e",
+        "exit_code": 2,
+        "watchdog": false,
+        "bits": 53,
+        "process_seconds": 3.3480007919715717,
+        "peak_rss_bytes": 2015166464,
+        "status": "NumericalError",
+        "iterations": 6,
+        "native_seconds": 3.283009333,
+        "api_seconds": 3.283580459,
+        "linear_solver": "condensed_faer",
+        "kkt_form": "condensed",
+        "arm": "A",
+        "point_sha256": "30c4c1185c43fb344a9353cc55f4b7b29c397cdb2740245c7c4266d394b804cf"
+      },
+      {
+        "command": [
+          "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/sdpx-fixed",
+          "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/17759-53.json",
+          "--precision",
+          "53",
+          "--threads",
+          "4",
+          "--output",
+          "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/runs/formal-17759-B/solution.json"
+        ],
+        "diagnostic_environment": {},
+        "binary_sha256": "77e52e20c51bb5c91ff13764b955d5d25c351fe0d689077151f9c26cf7be7469",
+        "input_sha256": "adc13fdf35a43f9266039868c08cb01f4ff74055c7ba91adeb8afaf7b7b5895e",
+        "exit_code": 2,
+        "watchdog": false,
+        "bits": 53,
+        "process_seconds": 3.375907042005565,
+        "peak_rss_bytes": 2011381760,
+        "status": "NumericalError",
+        "iterations": 6,
+        "native_seconds": 3.269476959,
+        "api_seconds": 3.270997833,
+        "linear_solver": "condensed_faer",
+        "kkt_form": "condensed",
+        "arm": "B",
+        "point_sha256": "30c4c1185c43fb344a9353cc55f4b7b29c397cdb2740245c7c4266d394b804cf"
+      }
+    ],
+    "points_identical": true,
+    "warning": "Single paired unsuccessful-run durations, not a speedup measurement of an accepted solution."
+  },
+  {
+    "case": "test2",
+    "order": "AB",
+    "runs": [
+      {
+        "command": [
+          "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/sdpx-baseline",
+          "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/test2-53.json",
+          "--precision",
+          "53",
+          "--threads",
+          "4",
+          "--output",
+          "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/runs/formal-test2-A/solution.json"
+        ],
+        "diagnostic_environment": {},
+        "binary_sha256": "2217c084c00ddc651c36ba01629787316ad90f6e4225b0e46400267a512e0596",
+        "input_sha256": "9b7953e570e5a51bc29c95e6871eaced8ecc9b0d737b8caedd76b777fb0c329c",
+        "exit_code": 2,
+        "watchdog": false,
+        "bits": 53,
+        "process_seconds": 222.51785316702444,
+        "peak_rss_bytes": 7783317504,
+        "status": "NumericalError",
+        "iterations": 22,
+        "native_seconds": 222.304595333,
+        "api_seconds": 222.305575292,
+        "linear_solver": "faer",
+        "kkt_form": "augmented",
+        "arm": "A",
+        "point_sha256": "5520a23f6f85999b4890474befc52449e7c47b3fa2e343190ca407a63510d892"
+      },
+      {
+        "command": [
+          "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/sdpx-fixed",
+          "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/test2-53.json",
+          "--precision",
+          "53",
+          "--threads",
+          "4",
+          "--output",
+          "/Users/southsnow/Documents/ChatGPT/sdp/work/lxz-kkt-20261101/runs/formal-test2-B/solution.json"
+        ],
+        "diagnostic_environment": {},
+        "binary_sha256": "77e52e20c51bb5c91ff13764b955d5d25c351fe0d689077151f9c26cf7be7469",
+        "input_sha256": "9b7953e570e5a51bc29c95e6871eaced8ecc9b0d737b8caedd76b777fb0c329c",
+        "exit_code": 2,
+        "watchdog": false,
+        "bits": 53,
+        "process_seconds": 218.5685965840239,
+        "peak_rss_bytes": 7776174080,
+        "status": "NumericalError",
+        "iterations": 22,
+        "native_seconds": 218.443188209,
+        "api_seconds": 218.4439685,
+        "linear_solver": "faer",
+        "kkt_form": "augmented",
+        "arm": "B",
+        "point_sha256": "5520a23f6f85999b4890474befc52449e7c47b3fa2e343190ca407a63510d892"
+      }
+    ],
+    "points_identical": true,
+    "warning": "Single paired unsuccessful-run durations, not a speedup measurement of an accepted solution."
+  }
+]

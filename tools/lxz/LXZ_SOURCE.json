@@ -1,0 +1,22 @@
+{
+  "source_project": "/Users/southsnow/Documents/ChatGPT/LXZ",
+  "release": "lxzsdp_2593_lambda1_certified_20261030.tar.gz",
+  "note": "Adapted exact rational reduction and certificate code; original research authorship is preserved. No PDHG solver or archived point is used.",
+  "upstream_sha256": {
+    "solver.hpp": "4eede152b264fcb97f7cd3b41b8a293fb357be630d7839274638ffc92ba3a941",
+    "reduce_main.cpp": "faa1b5f0eaa9f8a7a13c5ece3f484e27c5651b8267cbafef7ad141f40e1b9c48",
+    "kernel_main.cpp": "65b82d8e38719b32269850ac40f515d1e74de14285929418dedc099357ce40c7",
+    "certify_main.cpp": "38ce9c10f8225f66f05f3a16190489e36a3a99ba0ef908cd3f4652e2e8bad57c",
+    "refine.hpp": "54b7d40443f8c0d16349c98e729c9f81d3da1069b8354da55ee42c0731c2e087",
+    "model.hpp": "93130d5c4d7bbf52221b25713c2da32b5f2f367a36007ced9b754590ff5d1ba3",
+    "reduction.hpp": "b44a630eb144490f1204c43dac5395d21dcae4076295492608a3d00199610199",
+    "common_kernel.hpp": "8e3086e8981dbd6323b64c7084484a622da456c3b1c13d4ff2143b5bec6a6d49",
+    "numeric.hpp": "8c3adb08c60620cd3fc89d50904c099269f5a6b13c6034cfe9ac5348fa71d368",
+    "refine_main.cpp": "5475abe7dd17cfb66c38bf6a52afd4b715ceb23de2d887015190052f3f3a518c",
+    "main.cpp": "eef64336a7704197e08064cbfd31d2518df4fd33ea8dbc2bba3c0578ea202581",
+    "certify.hpp": "6d126fdfd7510280b0b913c05557b14cd6fa56c10997cbc1b555d3feb83429bc",
+    "verify_reduction.py": "2b11779b4ef7e38c48b6ed4bb33d5761edd56d331d79e4147a82cb428c68cd81",
+    "verify_kernel.py": "598169917999cc66172c9cc44439bf36bfe8ea03adcfd2115230209817e2f144",
+    "verify_exact_bounds.py": "11592a406bb427c3b18174d04f40d0b4ec8bf803648a2b62ac2b01ca4bfeac8a"
+  }
+}

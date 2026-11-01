@@ -1,0 +1,13 @@
+{
+  "binary_sha256": "77e52e20c51bb5c91ff13764b955d5d25c351fe0d689077151f9c26cf7be7469",
+  "features": "sdp-accelerate,faer-sparse",
+  "profile": "release",
+  "precision_bits": [
+    53,
+    128,
+    256,
+    512,
+    768,
+    1024
+  ]
+}

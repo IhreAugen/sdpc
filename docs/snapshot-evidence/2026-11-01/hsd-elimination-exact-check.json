@@ -1,0 +1,17 @@
+{
+  "evidence": "Exact finite computation plus explicit elimination derivation; not a general Float64 stability proof",
+  "checks": [
+    {
+      "quadratic": false,
+      "dimension": 13,
+      "exact_equal": true,
+      "exact_residual_zero": true
+    },
+    {
+      "quadratic": true,
+      "dimension": 13,
+      "exact_equal": true,
+      "exact_residual_zero": true
+    }
+  ]
+}

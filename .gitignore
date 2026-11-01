@@ -1,0 +1,8 @@
+/target/
+.DS_Store
+__pycache__/
+*.pyc
+
+# Benchmark suites, inputs and archived plans stay local (not published).
+/benchmark/
+/docs/archive/
