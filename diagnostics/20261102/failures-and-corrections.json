@@ -1,0 +1,26 @@
+{
+  "e2e-initial": {
+    "passed": false,
+    "reason": "local HTTP requests followed the configured web proxy and returned HTTP 500 before any native solve"
+  },
+  "e2e-native": {
+    "passed": false,
+    "reason": "local HTTP requests followed the configured web proxy and returned HTTP 500 before any native solve"
+  },
+  "qr-test2-before-compaction": {
+    "passed": false,
+    "reason": "triangular solve failed at zero pivot 3754; no rank truncation performed"
+  },
+  "qr-test2-active-initial": {
+    "passed": false,
+    "reason": "independent probe reconstruction indexing error after exact inactive-column removal; fixed and rerun in qrtest2-active-fixed"
+  },
+  "qr-test2-active-fixed": {
+    "passed": false,
+    "reason": "Float64 QR retained all 3754 active columns but produced unacceptable independently measured full linear residuals"
+  },
+  "other_setup_errors": [
+    "Initial probe imported unavailable threadpoolctl; no numerical solve ran. Probe now uses explicitly recorded BLAS environment limits.",
+    "Two path setup commands used an incorrect working-directory prefix; no solver ran. Corrected commands and subsequent successful run directories retained."
+  ]
+}

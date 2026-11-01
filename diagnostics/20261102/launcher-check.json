@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "health": {
+    "service": "sdpc",
+    "protocol": 1,
+    "precisions": [
+      53,
+      128,
+      256,
+      512,
+      768,
+      1024
+    ],
+    "binary_sha256": "77e52e20c51bb5c91ff13764b955d5d25c351fe0d689077151f9c26cf7be7469",
+    "max_threads": 4,
+    "queued": 0
+  },
+  "token_mode": "0o600",
+  "browser_form_served": true
+}

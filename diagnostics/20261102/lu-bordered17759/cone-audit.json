@@ -1,0 +1,5 @@
+{
+  "evidence": "Independent 80-digit full cone-row audit using diagonal R, not a solve or general stability proof",
+  "entries": 20162,
+  "max_cone_row_residual_from_R": "0.00000026617302204817486583939771323503097036756148289485501785198763676769294416504223"
+}
