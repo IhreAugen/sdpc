@@ -8,10 +8,10 @@ SDPX v0.9.4 is a Rust conic solver derived from Clarabel.rs, with one homogeneou
 self-dual interior-point engine for Float64 and fixed-precision MPFR arithmetic.
 It solves
 
-$$
+```math
 \min_x \; \tfrac12 x^\top P x + q^\top x
 \quad\text{subject to}\quad Ax+s=b,\;s\in\mathcal K.
-$$
+```
 
 Supported cones are zero, nonnegative, second-order, exponential, power,
 generalized power, PSD triangle, operator relative entropy and its limit cone.
@@ -150,7 +150,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 Use `sdpx_arithmetic::Bits256` or another `MpFloat<N>` type in place of
 `f64` for MPFR. PSD cones use upper-triangular column order with
-off-diagonals scaled by $\sqrt2$ (`svec`). For sampled SDP loading and
+off-diagonals scaled by $`\sqrt2`$ (`svec`). For sampled SDP loading and
 objective recovery, see the
 [bootstrap example](crates/solver/examples/rust/example_bootstrap.rs).
 Other [Rust examples](crates/solver/examples/rust/) cover ordinary SDP,
