@@ -34,7 +34,8 @@
     "SHA256SUMS",
     "README.md project display name: sdpc",
     "CURRENT_SNAPSHOT.md repository name: IhreAugen/sdpc",
-    "README.md GitHub math delimiters only (2026-12-23)"
+    "README.md GitHub math delimiters only (2026-12-23)",
+    "2026-12-24: scope MITNC-1.0 to original IhreAugen contributions, preserve the upstream LICENSE as LICENSE-APACHE and document the distinction in README.md"
   ],
   "verification_for_packaging": "Source comparison and archive checks; no new solver runs or full-suite claim.",
   "manifest_excludes_itself_and_sha256sums": true,
@@ -95,6 +96,12 @@
     },
     {
       "path": "LICENSE",
+      "sha256": "df6794772afa548445d2f92f5e8f35048ce2da24bc147dc86b4337029a8b55b1",
+      "bytes": 5839,
+      "mode": "100644"
+    },
+    {
+      "path": "LICENSE-APACHE",
       "sha256": "6e2f382771f8aab58e4868ddd0afe0c2fefe6b54f9681493a9c3d0f32906cfe1",
       "bytes": 10779,
       "mode": "100644"
@@ -107,8 +114,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "98a7c1cf47cdcba18518acb8fa90c15b778acc72f3f8e2f14bbadc66017116d7",
-      "bytes": 9384,
+      "sha256": "35346b6999c35d1861781a558081c45359a011b092e8ebfa497589d42b21d7cf",
+      "bytes": 9649,
       "mode": "100644"
     },
     {

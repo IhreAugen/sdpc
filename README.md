@@ -179,6 +179,11 @@ Documentation edits need only `git diff --check`. Detailed toolchain and
 input instructions are in the
 [development skill](.agents/skills/sdpx-development/SKILL.md).
 
+## License scope
+
+本仓库中 IhreAugen 有权授权的原创部分采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。
+SDPX.rs 与其他上游代码保留原许可。参见 [Apache-2.0 原文](LICENSE-APACHE)、[NOTICE](NOTICE) 和 [来源记录](provenance/)。
+
 ## Citation and attribution
 
 ```bibtex
